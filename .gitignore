@@ -1,0 +1,15 @@
+# 编译产物
+__pycache__/
+*.pyc
+*.pyo
+
+# 编辑器配置
+.vscode/
+
+# 项目打包备份（避免把 zip 再塞进仓库）
+project.zip
+*.zip
+
+# 系统文件
+.DS_Store
+Thumbs.db
